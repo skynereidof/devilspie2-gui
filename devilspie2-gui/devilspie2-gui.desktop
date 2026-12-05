@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=devilspie2-gui
+Comment=Przypisuj okna programów do ekranów za pomocą Devilspie2
+Exec=/usr/bin/python3 /usr/local/bin/ekrany-devilspie2.py
+Icon=preferences-desktop-display
+Terminal=false
+StartupNotify=true
+Categories=Settings;
